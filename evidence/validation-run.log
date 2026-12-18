@@ -1,0 +1,52 @@
+========================================================================
+SWYNEX TASK 01 - LISTINGS SCHEMA VALIDATION RUN
+Timestamp (UTC): 2026-12-18T12:08:39.576Z
+Node.js: v26.15.0
+Mongoose schema collection: listings
+Mongoose indexes defined: idx_listing_id_unique, idx_provider, idx_category, idx_status, idx_provider_category_status
+CSV/JSON input parity check: MATCH (24/24)
+NOTE: All practice and test records are SYNTHETIC / FICTIONAL.
+========================================================================
+
+[T01] Normal input (input/practice-data.csv - 24 records)
+  Expected: All 24 practice records pass Mongoose + Ajv ($jsonSchema) + uniqueness validation
+  Observed: 24/24 valid, 0 rejected
+  Result  : PASS
+
+[T02] Missing or empty input
+  Empty input check: Empty input rejected: 0 records found; no defaults applied
+  Row 1 (LISTING-9001): REJECTED -> status: status is required | price: price is required | price: must have required property 'price' | status: must have required property 'status'
+  Row 2 (LISTING-9002): REJECTED -> provider: provider must be a non-empty string | price: price is required | status: status is required | /provider: must match pattern "\S" | /price: must be integer | /status: must be equal to one of the allowed values
+  Result  : PASS
+
+[T03] Constraint violation (negative price and invalid status)
+  Row 1 (LISTING-9003): REJECTED -> price: price must be >= 0 | /price: must be >= 0
+  Row 2 (LISTING-9004): REJECTED -> status: status must be one of: open, pending, closed | /status: must be equal to one of the allowed values
+  Result  : PASS
+
+[T04] Duplicate listing_id
+  Row 1 (LISTING-9005): VALID -> OK
+  Row 2 (LISTING-9005): REJECTED -> listing_id: duplicate value "LISTING-9005" violates unique index idx_listing_id_unique
+  Result  : PASS
+
+[T05] Non-integer price (decimal and string)
+  Row 1 (LISTING-9006): REJECTED -> price: price must be an integer | /price: must be integer
+  Row 2 (LISTING-9007): REJECTED -> price: Cast to Number failed for value "352" (type string) at path "price" | /price: must be integer
+  Result  : PASS
+
+[T06] Invalid category enum
+  Row 1 (LISTING-9008): REJECTED -> category: category must be one of: Electronics, Office, Home, Accessories | /category: must be equal to one of the allowed values
+  Result  : PASS
+
+[T07] Invalid listing_id pattern
+  Row 1 (LST-123): REJECTED -> listing_id: listing_id must match pattern ^LISTING-\d{4}$ | /listing_id: must match pattern "^LISTING-\d{4}$"
+  Row 2 (LISTING-12345): REJECTED -> listing_id: listing_id must match pattern ^LISTING-\d{4}$ | /listing_id: must match pattern "^LISTING-\d{4}$"
+  Result  : PASS
+
+[T08] Unexpected extra property (strict schema check)
+  Row 1 (LISTING-9009): REJECTED -> Field `currency` is not in schema and strict mode is set to throw. | currency: must NOT have additional properties
+  Result  : PASS
+
+========================================================================
+SUMMARY: 8/8 test cases PASSED
+========================================================================

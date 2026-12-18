@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+
+# Environment & secrets
+.env
+.env.*
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Temporary logs (keep captured evidence logs)
+*.log
+!evidence/*.log

@@ -1,0 +1,585 @@
+{
+  "generated_at_utc": "2026-12-18T12:08:39.603Z",
+  "node_version": "v26.15.0",
+  "synthetic_data_only": true,
+  "csv_json_parity": true,
+  "schemas_verified": [
+    "schema/listing.schema.js",
+    "schema/listing.jsonschema.json"
+  ],
+  "overall_status": "PASS",
+  "test_cases": [
+    {
+      "test_id": "T01",
+      "test_case": "Normal input (24 synthetic practice records)",
+      "source": "input/practice-data.csv",
+      "expected": "All 24 records validate with 0 errors",
+      "observed": "24/24 records validated; 0 rejected (CSV/JSON parity=true)",
+      "pass_fail": "PASS",
+      "evidence": "evidence/validation-run.log",
+      "summary": {
+        "total": 24,
+        "valid": 24,
+        "invalid": 0
+      },
+      "records": [
+        {
+          "row": 1,
+          "listing_id": "LISTING-0001",
+          "valid": true,
+          "mongoose_valid": true,
+          "ajv_valid": true,
+          "unique_valid": true,
+          "mongoose_errors": [],
+          "ajv_errors": [],
+          "uniqueness_errors": []
+        },
+        {
+          "row": 2,
+          "listing_id": "LISTING-0002",
+          "valid": true,
+          "mongoose_valid": true,
+          "ajv_valid": true,
+          "unique_valid": true,
+          "mongoose_errors": [],
+          "ajv_errors": [],
+          "uniqueness_errors": []
+        },
+        {
+          "row": 3,
+          "listing_id": "LISTING-0003",
+          "valid": true,
+          "mongoose_valid": true,
+          "ajv_valid": true,
+          "unique_valid": true,
+          "mongoose_errors": [],
+          "ajv_errors": [],
+          "uniqueness_errors": []
+        },
+        {
+          "row": 4,
+          "listing_id": "LISTING-0004",
+          "valid": true,
+          "mongoose_valid": true,
+          "ajv_valid": true,
+          "unique_valid": true,
+          "mongoose_errors": [],
+          "ajv_errors": [],
+          "uniqueness_errors": []
+        },
+        {
+          "row": 5,
+          "listing_id": "LISTING-0005",
+          "valid": true,
+          "mongoose_valid": true,
+          "ajv_valid": true,
+          "unique_valid": true,
+          "mongoose_errors": [],
+          "ajv_errors": [],
+          "uniqueness_errors": []
+        },
+        {
+          "row": 6,
+          "listing_id": "LISTING-0006",
+          "valid": true,
+          "mongoose_valid": true,
+          "ajv_valid": true,
+          "unique_valid": true,
+          "mongoose_errors": [],
+          "ajv_errors": [],
+          "uniqueness_errors": []
+        },
+        {
+          "row": 7,
+          "listing_id": "LISTING-0007",
+          "valid": true,
+          "mongoose_valid": true,
+          "ajv_valid": true,
+          "unique_valid": true,
+          "mongoose_errors": [],
+          "ajv_errors": [],
+          "uniqueness_errors": []
+        },
+        {
+          "row": 8,
+          "listing_id": "LISTING-0008",
+          "valid": true,
+          "mongoose_valid": true,
+          "ajv_valid": true,
+          "unique_valid": true,
+          "mongoose_errors": [],
+          "ajv_errors": [],
+          "uniqueness_errors": []
+        },
+        {
+          "row": 9,
+          "listing_id": "LISTING-0009",
+          "valid": true,
+          "mongoose_valid": true,
+          "ajv_valid": true,
+          "unique_valid": true,
+          "mongoose_errors": [],
+          "ajv_errors": [],
+          "uniqueness_errors": []
+        },
+        {
+          "row": 10,
+          "listing_id": "LISTING-0010",
+          "valid": true,
+          "mongoose_valid": true,
+          "ajv_valid": true,
+          "unique_valid": true,
+          "mongoose_errors": [],
+          "ajv_errors": [],
+          "uniqueness_errors": []
+        },
+        {
+          "row": 11,
+          "listing_id": "LISTING-0011",
+          "valid": true,
+          "mongoose_valid": true,
+          "ajv_valid": true,
+          "unique_valid": true,
+          "mongoose_errors": [],
+          "ajv_errors": [],
+          "uniqueness_errors": []
+        },
+        {
+          "row": 12,
+          "listing_id": "LISTING-0012",
+          "valid": true,
+          "mongoose_valid": true,
+          "ajv_valid": true,
+          "unique_valid": true,
+          "mongoose_errors": [],
+          "ajv_errors": [],
+          "uniqueness_errors": []
+        },
+        {
+          "row": 13,
+          "listing_id": "LISTING-0013",
+          "valid": true,
+          "mongoose_valid": true,
+          "ajv_valid": true,
+          "unique_valid": true,
+          "mongoose_errors": [],
+          "ajv_errors": [],
+          "uniqueness_errors": []
+        },
+        {
+          "row": 14,
+          "listing_id": "LISTING-0014",
+          "valid": true,
+          "mongoose_valid": true,
+          "ajv_valid": true,
+          "unique_valid": true,
+          "mongoose_errors": [],
+          "ajv_errors": [],
+          "uniqueness_errors": []
+        },
+        {
+          "row": 15,
+          "listing_id": "LISTING-0015",
+          "valid": true,
+          "mongoose_valid": true,
+          "ajv_valid": true,
+          "unique_valid": true,
+          "mongoose_errors": [],
+          "ajv_errors": [],
+          "uniqueness_errors": []
+        },
+        {
+          "row": 16,
+          "listing_id": "LISTING-0016",
+          "valid": true,
+          "mongoose_valid": true,
+          "ajv_valid": true,
+          "unique_valid": true,
+          "mongoose_errors": [],
+          "ajv_errors": [],
+          "uniqueness_errors": []
+        },
+        {
+          "row": 17,
+          "listing_id": "LISTING-0017",
+          "valid": true,
+          "mongoose_valid": true,
+          "ajv_valid": true,
+          "unique_valid": true,
+          "mongoose_errors": [],
+          "ajv_errors": [],
+          "uniqueness_errors": []
+        },
+        {
+          "row": 18,
+          "listing_id": "LISTING-0018",
+          "valid": true,
+          "mongoose_valid": true,
+          "ajv_valid": true,
+          "unique_valid": true,
+          "mongoose_errors": [],
+          "ajv_errors": [],
+          "uniqueness_errors": []
+        },
+        {
+          "row": 19,
+          "listing_id": "LISTING-0019",
+          "valid": true,
+          "mongoose_valid": true,
+          "ajv_valid": true,
+          "unique_valid": true,
+          "mongoose_errors": [],
+          "ajv_errors": [],
+          "uniqueness_errors": []
+        },
+        {
+          "row": 20,
+          "listing_id": "LISTING-0020",
+          "valid": true,
+          "mongoose_valid": true,
+          "ajv_valid": true,
+          "unique_valid": true,
+          "mongoose_errors": [],
+          "ajv_errors": [],
+          "uniqueness_errors": []
+        },
+        {
+          "row": 21,
+          "listing_id": "LISTING-0021",
+          "valid": true,
+          "mongoose_valid": true,
+          "ajv_valid": true,
+          "unique_valid": true,
+          "mongoose_errors": [],
+          "ajv_errors": [],
+          "uniqueness_errors": []
+        },
+        {
+          "row": 22,
+          "listing_id": "LISTING-0022",
+          "valid": true,
+          "mongoose_valid": true,
+          "ajv_valid": true,
+          "unique_valid": true,
+          "mongoose_errors": [],
+          "ajv_errors": [],
+          "uniqueness_errors": []
+        },
+        {
+          "row": 23,
+          "listing_id": "LISTING-0023",
+          "valid": true,
+          "mongoose_valid": true,
+          "ajv_valid": true,
+          "unique_valid": true,
+          "mongoose_errors": [],
+          "ajv_errors": [],
+          "uniqueness_errors": []
+        },
+        {
+          "row": 24,
+          "listing_id": "LISTING-0024",
+          "valid": true,
+          "mongoose_valid": true,
+          "ajv_valid": true,
+          "unique_valid": true,
+          "mongoose_errors": [],
+          "ajv_errors": [],
+          "uniqueness_errors": []
+        }
+      ]
+    },
+    {
+      "test_id": "T02",
+      "test_case": "Missing or empty input",
+      "source": "input/synthetic-test-cases.json",
+      "expected": "All 2 invalid records and empty input rejected without silent filling",
+      "observed": "Empty CSV rejected (0 records); 2/2 invalid rows rejected (row 1: status: status is required; price: price is required | row 2: provider: provider must be a non-empty string; price: price is required; status: status is required)",
+      "pass_fail": "PASS",
+      "evidence": "evidence/validation-run.log",
+      "summary": {
+        "total": 2,
+        "valid": 0,
+        "invalid": 2
+      },
+      "records": [
+        {
+          "row": 1,
+          "listing_id": "LISTING-9001",
+          "valid": false,
+          "mongoose_valid": false,
+          "ajv_valid": false,
+          "unique_valid": true,
+          "mongoose_errors": [
+            "status: status is required",
+            "price: price is required"
+          ],
+          "ajv_errors": [
+            "price: must have required property 'price'",
+            "status: must have required property 'status'"
+          ],
+          "uniqueness_errors": []
+        },
+        {
+          "row": 2,
+          "listing_id": "LISTING-9002",
+          "valid": false,
+          "mongoose_valid": false,
+          "ajv_valid": false,
+          "unique_valid": true,
+          "mongoose_errors": [
+            "provider: provider must be a non-empty string",
+            "price: price is required",
+            "status: status is required"
+          ],
+          "ajv_errors": [
+            "/provider: must match pattern \"\\S\"",
+            "/price: must be integer",
+            "/status: must be equal to one of the allowed values"
+          ],
+          "uniqueness_errors": []
+        }
+      ]
+    },
+    {
+      "test_id": "T03",
+      "test_case": "Constraint violation (negative price and invalid status)",
+      "source": "input/synthetic-test-cases.json",
+      "expected": "All 2 invalid records rejected without silent filling",
+      "observed": "0/2 valid, 2 rejected (row 1: price: price must be >= 0 | row 2: status: status must be one of: open, pending, closed)",
+      "pass_fail": "PASS",
+      "evidence": "evidence/validation-run.log",
+      "summary": {
+        "total": 2,
+        "valid": 0,
+        "invalid": 2
+      },
+      "records": [
+        {
+          "row": 1,
+          "listing_id": "LISTING-9003",
+          "valid": false,
+          "mongoose_valid": false,
+          "ajv_valid": false,
+          "unique_valid": true,
+          "mongoose_errors": [
+            "price: price must be >= 0"
+          ],
+          "ajv_errors": [
+            "/price: must be >= 0"
+          ],
+          "uniqueness_errors": []
+        },
+        {
+          "row": 2,
+          "listing_id": "LISTING-9004",
+          "valid": false,
+          "mongoose_valid": false,
+          "ajv_valid": false,
+          "unique_valid": true,
+          "mongoose_errors": [
+            "status: status must be one of: open, pending, closed"
+          ],
+          "ajv_errors": [
+            "/status: must be equal to one of the allowed values"
+          ],
+          "uniqueness_errors": []
+        }
+      ]
+    },
+    {
+      "test_id": "T04",
+      "test_case": "Duplicate listing_id",
+      "source": "input/synthetic-test-cases.json",
+      "expected": "1st record valid; 2nd duplicate listing_id rejected",
+      "observed": "1/2 valid, 1 rejected (row 1: VALID | row 2: listing_id: duplicate value \"LISTING-9005\" violates unique index idx_listing_id_unique)",
+      "pass_fail": "PASS",
+      "evidence": "evidence/validation-run.log",
+      "summary": {
+        "total": 2,
+        "valid": 1,
+        "invalid": 1
+      },
+      "records": [
+        {
+          "row": 1,
+          "listing_id": "LISTING-9005",
+          "valid": true,
+          "mongoose_valid": true,
+          "ajv_valid": true,
+          "unique_valid": true,
+          "mongoose_errors": [],
+          "ajv_errors": [],
+          "uniqueness_errors": []
+        },
+        {
+          "row": 2,
+          "listing_id": "LISTING-9005",
+          "valid": false,
+          "mongoose_valid": true,
+          "ajv_valid": true,
+          "unique_valid": false,
+          "mongoose_errors": [],
+          "ajv_errors": [],
+          "uniqueness_errors": [
+            "listing_id: duplicate value \"LISTING-9005\" violates unique index idx_listing_id_unique"
+          ]
+        }
+      ]
+    },
+    {
+      "test_id": "T05",
+      "test_case": "Non-integer price (decimal and string)",
+      "source": "input/synthetic-test-cases.json",
+      "expected": "All 2 invalid records rejected without silent filling",
+      "observed": "0/2 valid, 2 rejected (row 1: price: price must be an integer | row 2: price: Cast to Number failed for value \"352\" (type string) at path \"price\")",
+      "pass_fail": "PASS",
+      "evidence": "evidence/validation-run.log",
+      "summary": {
+        "total": 2,
+        "valid": 0,
+        "invalid": 2
+      },
+      "records": [
+        {
+          "row": 1,
+          "listing_id": "LISTING-9006",
+          "valid": false,
+          "mongoose_valid": false,
+          "ajv_valid": false,
+          "unique_valid": true,
+          "mongoose_errors": [
+            "price: price must be an integer"
+          ],
+          "ajv_errors": [
+            "/price: must be integer"
+          ],
+          "uniqueness_errors": []
+        },
+        {
+          "row": 2,
+          "listing_id": "LISTING-9007",
+          "valid": false,
+          "mongoose_valid": false,
+          "ajv_valid": false,
+          "unique_valid": true,
+          "mongoose_errors": [
+            "price: Cast to Number failed for value \"352\" (type string) at path \"price\""
+          ],
+          "ajv_errors": [
+            "/price: must be integer"
+          ],
+          "uniqueness_errors": []
+        }
+      ]
+    },
+    {
+      "test_id": "T06",
+      "test_case": "Invalid category enum",
+      "source": "input/synthetic-test-cases.json",
+      "expected": "All 1 invalid records rejected without silent filling",
+      "observed": "0/1 valid, 1 rejected (row 1: category: category must be one of: Electronics, Office, Home, Accessories)",
+      "pass_fail": "PASS",
+      "evidence": "evidence/validation-run.log",
+      "summary": {
+        "total": 1,
+        "valid": 0,
+        "invalid": 1
+      },
+      "records": [
+        {
+          "row": 1,
+          "listing_id": "LISTING-9008",
+          "valid": false,
+          "mongoose_valid": false,
+          "ajv_valid": false,
+          "unique_valid": true,
+          "mongoose_errors": [
+            "category: category must be one of: Electronics, Office, Home, Accessories"
+          ],
+          "ajv_errors": [
+            "/category: must be equal to one of the allowed values"
+          ],
+          "uniqueness_errors": []
+        }
+      ]
+    },
+    {
+      "test_id": "T07",
+      "test_case": "Invalid listing_id pattern",
+      "source": "input/synthetic-test-cases.json",
+      "expected": "All 2 invalid records rejected without silent filling",
+      "observed": "0/2 valid, 2 rejected (row 1: listing_id: listing_id must match pattern ^LISTING-\\d{4}$ | row 2: listing_id: listing_id must match pattern ^LISTING-\\d{4}$)",
+      "pass_fail": "PASS",
+      "evidence": "evidence/validation-run.log",
+      "summary": {
+        "total": 2,
+        "valid": 0,
+        "invalid": 2
+      },
+      "records": [
+        {
+          "row": 1,
+          "listing_id": "LST-123",
+          "valid": false,
+          "mongoose_valid": false,
+          "ajv_valid": false,
+          "unique_valid": true,
+          "mongoose_errors": [
+            "listing_id: listing_id must match pattern ^LISTING-\\d{4}$"
+          ],
+          "ajv_errors": [
+            "/listing_id: must match pattern \"^LISTING-\\d{4}$\""
+          ],
+          "uniqueness_errors": []
+        },
+        {
+          "row": 2,
+          "listing_id": "LISTING-12345",
+          "valid": false,
+          "mongoose_valid": false,
+          "ajv_valid": false,
+          "unique_valid": true,
+          "mongoose_errors": [
+            "listing_id: listing_id must match pattern ^LISTING-\\d{4}$"
+          ],
+          "ajv_errors": [
+            "/listing_id: must match pattern \"^LISTING-\\d{4}$\""
+          ],
+          "uniqueness_errors": []
+        }
+      ]
+    },
+    {
+      "test_id": "T08",
+      "test_case": "Unexpected extra property (strict schema check)",
+      "source": "input/synthetic-test-cases.json",
+      "expected": "All 1 invalid records rejected without silent filling",
+      "observed": "0/1 valid, 1 rejected (row 1: Field `currency` is not in schema and strict mode is set to throw.)",
+      "pass_fail": "PASS",
+      "evidence": "evidence/validation-run.log",
+      "summary": {
+        "total": 1,
+        "valid": 0,
+        "invalid": 1
+      },
+      "records": [
+        {
+          "row": 1,
+          "listing_id": "LISTING-9009",
+          "valid": false,
+          "mongoose_valid": false,
+          "ajv_valid": false,
+          "unique_valid": true,
+          "mongoose_errors": [
+            "Field `currency` is not in schema and strict mode is set to throw."
+          ],
+          "ajv_errors": [
+            "currency: must NOT have additional properties"
+          ],
+          "uniqueness_errors": []
+        }
+      ]
+    }
+  ]
+}

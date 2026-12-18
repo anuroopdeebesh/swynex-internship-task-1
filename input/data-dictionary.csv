@@ -1,0 +1,6 @@
+field,example,meaning_or_unit
+listing_id,LISTING-0001,Synthetic identifier; preserve as text
+provider,Provider C,Provider; fictional practice value
+category,Electronics,Category; fictional practice value
+price,352,Price; fictional practice value
+status,open,Status; fictional practice value

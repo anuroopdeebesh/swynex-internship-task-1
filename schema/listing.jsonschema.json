@@ -1,0 +1,59 @@
+{
+  "$jsonSchema": {
+    "bsonType": "object",
+    "title": "Listing",
+    "description": "MongoDB $jsonSchema validator for the listings collection (Swynex Task 01; synthetic practice data). Price currency/unit is unspecified in data-dictionary.csv.",
+    "required": [
+      "listing_id",
+      "provider",
+      "category",
+      "price",
+      "status"
+    ],
+    "additionalProperties": false,
+    "properties": {
+      "_id": {
+        "bsonType": "objectId",
+        "description": "MongoDB internal document identifier"
+      },
+      "listing_id": {
+        "bsonType": "string",
+        "pattern": "^LISTING-\\d{4}$",
+        "description": "Synthetic listing identifier preserved as text (unique)"
+      },
+      "provider": {
+        "bsonType": "string",
+        "minLength": 1,
+        "pattern": "\\S",
+        "description": "Provider name; required non-empty string"
+      },
+      "category": {
+        "bsonType": "string",
+        "enum": [
+          "Electronics",
+          "Office",
+          "Home",
+          "Accessories"
+        ],
+        "description": "Listing category enum derived from practice-data.csv"
+      },
+      "price": {
+        "bsonType": [
+          "int",
+          "long"
+        ],
+        "minimum": 0,
+        "description": "Non-negative integer price (currency/unit unspecified in data-dictionary.csv)"
+      },
+      "status": {
+        "bsonType": "string",
+        "enum": [
+          "open",
+          "pending",
+          "closed"
+        ],
+        "description": "Listing lifecycle status"
+      }
+    }
+  }
+}

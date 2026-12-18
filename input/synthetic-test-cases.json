@@ -1,0 +1,147 @@
+{
+  "dataset_label": "SYNTHETIC_TEST_CASES",
+  "synthetic": true,
+  "description": "All records in this file are 100% synthetic/fictional test cases created for Swynex Task 01 schema validation. Do not treat as real data.",
+  "test_cases": [
+    {
+      "test_id": "T02",
+      "test_case": "Missing or empty input",
+      "expected": "REJECT",
+      "notes": "Tests empty dataset and records with missing, null, empty-string, or whitespace-only required fields; nothing may be silently defaulted.",
+      "include_empty_csv_check": true,
+      "records": [
+        {
+          "listing_id": "LISTING-9001",
+          "provider": "Provider A",
+          "category": "Electronics"
+        },
+        {
+          "listing_id": "LISTING-9002",
+          "provider": "   ",
+          "category": "Home",
+          "price": null,
+          "status": ""
+        }
+      ]
+    },
+    {
+      "test_id": "T03",
+      "test_case": "Constraint violation (negative price and invalid status)",
+      "expected": "REJECT",
+      "notes": "Tests price < 0 (-25) and status outside enum [open, pending, closed] ('sold').",
+      "records": [
+        {
+          "listing_id": "LISTING-9003",
+          "provider": "Provider B",
+          "category": "Office",
+          "price": -25,
+          "status": "open"
+        },
+        {
+          "listing_id": "LISTING-9004",
+          "provider": "Provider C",
+          "category": "Accessories",
+          "price": 150,
+          "status": "sold"
+        }
+      ]
+    },
+    {
+      "test_id": "T04",
+      "test_case": "Duplicate listing_id",
+      "expected": "REJECT_DUPLICATE",
+      "notes": "First record (LISTING-9005) is valid; second record reuses LISTING-9005 and must be rejected by unique listing_id enforcement.",
+      "records": [
+        {
+          "listing_id": "LISTING-9005",
+          "provider": "Provider A",
+          "category": "Electronics",
+          "price": 200,
+          "status": "open"
+        },
+        {
+          "listing_id": "LISTING-9005",
+          "provider": "Provider B",
+          "category": "Home",
+          "price": 220,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "test_id": "T05",
+      "test_case": "Non-integer price (decimal and string)",
+      "expected": "REJECT",
+      "notes": "Tests decimal price (199.99) and string-typed numeric price ('352') against strict integer enforcement.",
+      "records": [
+        {
+          "listing_id": "LISTING-9006",
+          "provider": "Provider A",
+          "category": "Electronics",
+          "price": 199.99,
+          "status": "open"
+        },
+        {
+          "listing_id": "LISTING-9007",
+          "provider": "Provider C",
+          "category": "Electronics",
+          "price": "352",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "test_id": "T06",
+      "test_case": "Invalid category enum",
+      "expected": "REJECT",
+      "notes": "Tests category ('Furniture') outside observed enum [Electronics, Office, Home, Accessories].",
+      "records": [
+        {
+          "listing_id": "LISTING-9008",
+          "provider": "Provider B",
+          "category": "Furniture",
+          "price": 300,
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "test_id": "T07",
+      "test_case": "Invalid listing_id pattern",
+      "expected": "REJECT",
+      "notes": "Tests listing_id values that violate ^LISTING-\\d{4}$ ('LST-123' and 'LISTING-12345').",
+      "records": [
+        {
+          "listing_id": "LST-123",
+          "provider": "Provider A",
+          "category": "Home",
+          "price": 100,
+          "status": "open"
+        },
+        {
+          "listing_id": "LISTING-12345",
+          "provider": "Provider B",
+          "category": "Office",
+          "price": 120,
+          "status": "closed"
+        }
+      ]
+    },
+    {
+      "test_id": "T08",
+      "test_case": "Unexpected extra property (strict schema check)",
+      "expected": "REJECT",
+      "notes": "Tests strict: 'throw' and additionalProperties: false by including an undocumented field.",
+      "records": [
+        {
+          "listing_id": "LISTING-9009",
+          "provider": "Provider C",
+          "category": "Electronics",
+          "price": 250,
+          "status": "open",
+          "currency": "USD"
+        }
+      ]
+    }
+  ]
+}

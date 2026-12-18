@@ -1,0 +1,170 @@
+[
+  {
+    "listing_id": "LISTING-0001",
+    "provider": "Provider C",
+    "category": "Electronics",
+    "price": 352,
+    "status": "open"
+  },
+  {
+    "listing_id": "LISTING-0002",
+    "provider": "Provider C",
+    "category": "Electronics",
+    "price": 331,
+    "status": "open"
+  },
+  {
+    "listing_id": "LISTING-0003",
+    "provider": "Provider B",
+    "category": "Office",
+    "price": 388,
+    "status": "open"
+  },
+  {
+    "listing_id": "LISTING-0004",
+    "provider": "Provider C",
+    "category": "Electronics",
+    "price": 435,
+    "status": "open"
+  },
+  {
+    "listing_id": "LISTING-0005",
+    "provider": "Provider C",
+    "category": "Electronics",
+    "price": 118,
+    "status": "open"
+  },
+  {
+    "listing_id": "LISTING-0006",
+    "provider": "Provider B",
+    "category": "Office",
+    "price": 164,
+    "status": "pending"
+  },
+  {
+    "listing_id": "LISTING-0007",
+    "provider": "Provider C",
+    "category": "Electronics",
+    "price": 182,
+    "status": "pending"
+  },
+  {
+    "listing_id": "LISTING-0008",
+    "provider": "Provider A",
+    "category": "Home",
+    "price": 42,
+    "status": "open"
+  },
+  {
+    "listing_id": "LISTING-0009",
+    "provider": "Provider B",
+    "category": "Electronics",
+    "price": 95,
+    "status": "open"
+  },
+  {
+    "listing_id": "LISTING-0010",
+    "provider": "Provider C",
+    "category": "Electronics",
+    "price": 175,
+    "status": "pending"
+  },
+  {
+    "listing_id": "LISTING-0011",
+    "provider": "Provider A",
+    "category": "Electronics",
+    "price": 332,
+    "status": "closed"
+  },
+  {
+    "listing_id": "LISTING-0012",
+    "provider": "Provider C",
+    "category": "Home",
+    "price": 148,
+    "status": "closed"
+  },
+  {
+    "listing_id": "LISTING-0013",
+    "provider": "Provider B",
+    "category": "Electronics",
+    "price": 424,
+    "status": "open"
+  },
+  {
+    "listing_id": "LISTING-0014",
+    "provider": "Provider B",
+    "category": "Office",
+    "price": 242,
+    "status": "pending"
+  },
+  {
+    "listing_id": "LISTING-0015",
+    "provider": "Provider B",
+    "category": "Electronics",
+    "price": 311,
+    "status": "pending"
+  },
+  {
+    "listing_id": "LISTING-0016",
+    "provider": "Provider C",
+    "category": "Accessories",
+    "price": 263,
+    "status": "pending"
+  },
+  {
+    "listing_id": "LISTING-0017",
+    "provider": "Provider B",
+    "category": "Electronics",
+    "price": 173,
+    "status": "pending"
+  },
+  {
+    "listing_id": "LISTING-0018",
+    "provider": "Provider C",
+    "category": "Home",
+    "price": 335,
+    "status": "pending"
+  },
+  {
+    "listing_id": "LISTING-0019",
+    "provider": "Provider A",
+    "category": "Home",
+    "price": 344,
+    "status": "closed"
+  },
+  {
+    "listing_id": "LISTING-0020",
+    "provider": "Provider B",
+    "category": "Electronics",
+    "price": 435,
+    "status": "open"
+  },
+  {
+    "listing_id": "LISTING-0021",
+    "provider": "Provider A",
+    "category": "Home",
+    "price": 472,
+    "status": "open"
+  },
+  {
+    "listing_id": "LISTING-0022",
+    "provider": "Provider B",
+    "category": "Home",
+    "price": 176,
+    "status": "open"
+  },
+  {
+    "listing_id": "LISTING-0023",
+    "provider": "Provider C",
+    "category": "Home",
+    "price": 112,
+    "status": "closed"
+  },
+  {
+    "listing_id": "LISTING-0024",
+    "provider": "Provider B",
+    "category": "Electronics",
+    "price": 253,
+    "status": "pending"
+  }
+]

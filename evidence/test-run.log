@@ -1,0 +1,52 @@
+Test: Normal Input
+Expected: Valid
+Observed: Valid
+Test Result: PASS
+
+Test: Missing Provider
+Expected: Invalid
+Observed: Invalid
+Test Result: PASS
+Reason: Listing validation failed: provider: Path `provider` is required.
+
+Test: Invalid Category
+Expected: Invalid
+Observed: Invalid
+Test Result: PASS
+Reason: Listing validation failed: category: `Furniture` is not a valid enum value for path `category`.
+
+Test: Invalid Listing ID
+Expected: Invalid
+Observed: Invalid
+Test Result: PASS
+Reason: Listing validation failed: listing_id: Path `listing_id` is invalid (TEST-0004).
+
+Test: Negative Price
+Expected: Invalid
+Observed: Invalid
+Test Result: PASS
+Reason: Listing validation failed: price: Path `price` (-100) is less than minimum allowed value (0).
+
+Test: Invalid Status
+Expected: Invalid
+Observed: Invalid
+Test Result: PASS
+Reason: Listing validation failed: status: `sold` is not a valid enum value for path `status`.
+
+Test: Non-Integer Price
+Expected: Invalid
+Observed: Invalid
+Test Result: PASS
+Reason: Listing validation failed: price: Path `price` (199.99) must be an integer.
+
+Test: Empty Input
+Expected: Invalid
+Observed: Invalid
+Test Result: PASS
+Reason: Input dataset is empty (0 records); nothing silently filled.
+
+Test: Duplicate Listing ID
+Expected: Invalid
+Observed: Invalid
+Test Result: PASS
+Reason: E11000 duplicate key error: listing_id "LISTING-9008" already exists.

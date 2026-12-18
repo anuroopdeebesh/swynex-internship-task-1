@@ -1,0 +1,25 @@
+listing_id,provider,category,price,status
+LISTING-0001,Provider C,Electronics,352,open
+LISTING-0002,Provider C,Electronics,331,open
+LISTING-0003,Provider B,Office,388,open
+LISTING-0004,Provider C,Electronics,435,open
+LISTING-0005,Provider C,Electronics,118,open
+LISTING-0006,Provider B,Office,164,pending
+LISTING-0007,Provider C,Electronics,182,pending
+LISTING-0008,Provider A,Home,42,open
+LISTING-0009,Provider B,Electronics,95,open
+LISTING-0010,Provider C,Electronics,175,pending
+LISTING-0011,Provider A,Electronics,332,closed
+LISTING-0012,Provider C,Home,148,closed
+LISTING-0013,Provider B,Electronics,424,open
+LISTING-0014,Provider B,Office,242,pending
+LISTING-0015,Provider B,Electronics,311,pending
+LISTING-0016,Provider C,Accessories,263,pending
+LISTING-0017,Provider B,Electronics,173,pending
+LISTING-0018,Provider C,Home,335,pending
+LISTING-0019,Provider A,Home,344,closed
+LISTING-0020,Provider B,Electronics,435,open
+LISTING-0021,Provider A,Home,472,open
+LISTING-0022,Provider B,Home,176,open
+LISTING-0023,Provider C,Home,112,closed
+LISTING-0024,Provider B,Electronics,253,pending
