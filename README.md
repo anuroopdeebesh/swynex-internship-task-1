@@ -20,13 +20,13 @@ The project provides both a Mongoose schema and a MongoDB `$jsonSchema` validato
 
 ## Listing Schema
 
-| Field | Type | Rules |
-| --- | --- | --- |
-| `listing_id` | String | Required and unique. Must match `LISTING-` followed by four digits. |
-| `provider` | String | Required. Must contain at least one non-whitespace character. |
-| `category` | String | Required. One of `Electronics`, `Office`, `Home`, or `Accessories`. |
-| `price` | Integer | Required and greater than or equal to zero. |
-| `status` | String | Required. One of `open`, `pending`, or `closed`. |
+| Field        | Type    | Rules                                                               |
+| ------------ | ------- | ------------------------------------------------------------------- |
+| `listing_id` | String  | Required and unique. Must match `LISTING-` followed by four digits. |
+| `provider`   | String  | Required. Must contain at least one non-whitespace character.       |
+| `category`   | String  | Required. One of `Electronics`, `Office`, `Home`, or `Accessories`. |
+| `price`      | Integer | Required and greater than or equal to zero.                         |
+| `status`     | String  | Required. One of `open`, `pending`, or `closed`.                    |
 
 The schema rejects missing fields, blank values, duplicate IDs, extra properties, invalid enum values, negative prices, and non-integer prices.
 
@@ -138,16 +138,16 @@ The concise suite covers normal input and common invalid cases, including:
 
 The detailed suite covers eight test groups:
 
-| Test | Coverage |
-| --- | --- |
-| T01 | 24 valid synthetic practice records |
-| T02 | Missing and blank input |
-| T03 | Negative prices and invalid statuses |
-| T04 | Duplicate listing IDs |
-| T05 | Non-integer prices |
-| T06 | Invalid categories |
-| T07 | Invalid listing ID patterns |
-| T08 | Unexpected extra fields |
+| Test | Coverage                             |
+| ---- | ------------------------------------ |
+| T01  | 24 valid synthetic practice records  |
+| T02  | Missing and blank input              |
+| T03  | Negative prices and invalid statuses |
+| T04  | Duplicate listing IDs                |
+| T05  | Non-integer prices                   |
+| T06  | Invalid categories                   |
+| T07  | Invalid listing ID patterns          |
+| T08  | Unexpected extra fields              |
 
 Detailed results are available in:
 
